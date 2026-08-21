@@ -1,0 +1,15 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Windows system file
+desktop.ini
+
+# PowerPoint file you don't want pushed
+ROI LENS (2).pptx
+
+# Common junk (safe to include even if unused)
+__pycache__/
+*.pyc
+.DS_Store
+*.log
+.env
